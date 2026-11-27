@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "my-arabic-cards"
+version = "1.0.0"
+description = "Mobile-first Arabic vocabulary flashcard and pronunciation grading application"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Younes mulla & abd alghani", email = "Younes.mulla12@gmail.com" }
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "ruff>=0.4.0",
+]
+
+[project.scripts]
+my-arabic-cards = "my_arabic_cards.main:run_demo"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
