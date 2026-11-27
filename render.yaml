@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: my-arabic-cards
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    dockerfilePath: ./Dockerfile
