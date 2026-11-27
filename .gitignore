@@ -1,0 +1,34 @@
+# Python byte-compiled and cache files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Packaging and distribution
+build/
+dist/
+*.egg-info/
+
+# SQLite and temporary audio recordings
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.wav
+
+# Environment variables and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
